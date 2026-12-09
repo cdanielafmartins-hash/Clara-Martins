@@ -1,0 +1,97 @@
+{
+  "experiences": [
+    {
+      "id": "cynergia",
+      "role": "Assistente de Direcção",
+      "organization": "Cynergia",
+      "location": "Santo Tirso",
+      "period": "Abr 2025 – Jan 2026",
+      "category": "gestao",
+      "featured": false,
+      "highlights": [
+        "Organização rigorosa de processos e informação operacional",
+        "Competências reforçadas em gestão, método e resolução de problemas"
+      ]
+    },
+    {
+      "id": "maceiras",
+      "role": "Técnica de Farmácia",
+      "organization": "Farmácia Maceiras",
+      "location": "Louro",
+      "period": "Jun 2024 – Mar 2025",
+      "category": "farmacia",
+      "featured": false,
+      "highlights": [
+        "Atendimento ao público e gestão de medicamentos",
+        "Reposição e organização de lineares e armazém"
+      ]
+    },
+    {
+      "id": "monteiro-mamede",
+      "role": "Técnica de Farmácia",
+      "organization": "Farmácia Monteiro Mamede, Soc. Uni. Lda",
+      "location": "Agrela",
+      "period": "Ago 2012 – Mai 2024",
+      "category": "farmacia",
+      "featured": true,
+      "highlights": [
+        "Atendimento ao público com foco nas necessidades individuais do utente",
+        "Gestão e controlo de stocks, encomendas e validades",
+        "Preparação, reembalagem e rotulagem de medicamentos",
+        "Cumprimento de normas e protocolos farmacêuticos",
+        "Limpeza e organização do espaço e dos equipamentos"
+      ]
+    },
+    {
+      "id": "vilalva-tecnica",
+      "role": "Técnica de Farmácia",
+      "organization": "Farmácia Vilalva",
+      "location": "Santo Tirso",
+      "period": "Jun 2011 – Mar 2012",
+      "category": "farmacia",
+      "featured": false,
+      "highlights": []
+    },
+    {
+      "id": "ipo-porto",
+      "role": "Estágio — Farmácia Hospitalar",
+      "organization": "Instituto Português de Oncologia do Porto Francisco Gentil, EPE",
+      "location": "Porto",
+      "period": "Mar – Mai 2011",
+      "category": "farmacia",
+      "featured": true,
+      "highlights": [
+        "Preparação e distribuição de medicamentos em contexto hospitalar oncológico",
+        "Cumprimento rigoroso de protocolos de segurança e controlo de substâncias",
+        "Colaboração com equipas multidisciplinares de saúde"
+      ]
+    },
+    {
+      "id": "vilalva-estagio",
+      "role": "Estagiária de Farmácia",
+      "organization": "Farmácia Vilalva",
+      "location": "Santo Tirso",
+      "period": "Nov 2010 – Mai 2011",
+      "category": "farmacia",
+      "featured": false,
+      "highlights": []
+    }
+  ],
+  "otherExperiences": [
+    {
+      "role": "Funcionária de escritório",
+      "organization": "Junta de Freguesia e CTT",
+      "period": "2008–2010"
+    },
+    {
+      "role": "Empregada de mesa",
+      "organization": "Bitocles Café",
+      "period": "2010"
+    },
+    {
+      "role": "Operadora de caixa",
+      "organization": "Pingo Doce",
+      "period": "2007"
+    }
+  ]
+}

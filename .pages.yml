@@ -1,0 +1,384 @@
+media:
+  input: public/assets
+  output: /assets
+
+content:
+  - name: profile
+    label: Perfil, Apresentação e Contactos
+    type: file
+    path: src/content/profile.json
+    fields:
+      - name: fullName
+        label: Nome completo
+        type: string
+        required: true
+      - name: shortName
+        label: Nome curto (cabeçalho)
+        type: string
+        required: true
+      - name: role
+        label: Profissão / Título
+        type: string
+        required: true
+      - name: location
+        label: Localidade
+        type: string
+        required: true
+      - name: birthDate
+        label: Data de nascimento
+        type: string
+      - name: phone
+        label: Telemóvel
+        type: string
+      - name: email
+        label: Email
+        type: string
+      - name: drivingLicense
+        label: Carta de condução
+        type: string
+      - name: photoUrl
+        label: Fotografia de perfil
+        type: image
+        description: Fotografia principal apresentada no portefólio e no CV em PDF.
+      - name: summary
+        label: Apresentação profissional (Sobre mim)
+        type: text
+        required: true
+      - name: availability
+        label: Disponibilidade
+        type: string
+        list: true
+      - name: complementaryHealth
+        label: Formação complementar em saúde
+        type: string
+        list: true
+      - name: keyHighlights
+        label: Destaques iniciais
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{value} — {label}"
+        fields:
+          - name: value
+            label: Valor / Título curto
+            type: string
+            required: true
+          - name: label
+            label: Descrição
+            type: string
+            required: true
+
+  - name: experience
+    label: Experiência Profissional
+    type: file
+    path: src/content/experience.json
+    fields:
+      - name: experiences
+        label: Experiência principal
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{role} · {organization} ({period})"
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: role
+            label: Função / Cargo
+            type: string
+            required: true
+          - name: organization
+            label: Organização / Entidade
+            type: string
+            required: true
+          - name: location
+            label: Localidade
+            type: string
+          - name: period
+            label: Período
+            type: string
+            required: true
+          - name: category
+            label: Categoria
+            type: select
+            required: true
+            options:
+              values:
+                - label: Farmácia
+                  value: farmacia
+                - label: Gestão e Direção
+                  value: gestao
+          - name: featured
+            label: Destacar cartão
+            type: boolean
+            default: false
+          - name: highlights
+            label: Responsabilidades e tarefas
+            type: string
+            list: true
+      - name: otherExperiences
+        label: Outros contextos profissionais
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{role} · {organization} ({period})"
+        fields:
+          - name: role
+            label: Função
+            type: string
+            required: true
+          - name: organization
+            label: Entidade
+            type: string
+            required: true
+          - name: period
+            label: Período
+            type: string
+            required: true
+
+  - name: education
+    label: Formação Académica e Certificações
+    type: file
+    path: src/content/education.json
+    fields:
+      - name: universityFormations
+        label: Formação académica e universitária
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title} · {institution} ({period})"
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: title
+            label: Designação do curso / formação
+            type: string
+            required: true
+          - name: institution
+            label: Instituição
+            type: string
+            required: true
+          - name: location
+            label: Localidade
+            type: string
+          - name: period
+            label: Período
+            type: string
+            required: true
+          - name: categoryLabel
+            label: Etiqueta de categoria
+            type: string
+            required: true
+          - name: subModules
+            label: Unidades de formação (opcional)
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title} ({date})"
+            fields:
+              - name: title
+                label: Designação
+                type: string
+                required: true
+              - name: duration
+                label: Duração
+                type: string
+              - name: date
+                label: Data
+                type: string
+              - name: objective
+                label: Objetivo
+                type: text
+          - name: courses
+            label: Cursos associados (opcional)
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title} ({period})"
+            fields:
+              - name: title
+                label: Designação do curso
+                type: string
+                required: true
+              - name: period
+                label: Período
+                type: string
+                required: true
+      - name: certifications
+        label: Certificações e formação contínua (incluídas no CV PDF)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title} ({date})"
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: code
+            label: Código UFCD (opcional)
+            type: string
+          - name: title
+            label: Designação da formação
+            type: string
+            required: true
+          - name: entity
+            label: Entidade / Enquadramento
+            type: string
+            required: true
+          - name: duration
+            label: Duração
+            type: string
+            required: true
+          - name: credits
+            label: Pontos de crédito (opcional)
+            type: string
+          - name: date
+            label: Data de certificação
+            type: string
+            required: true
+          - name: category
+            label: Área temática
+            type: select
+            required: true
+            options:
+              values:
+                - label: Farmácia e Pedagogia
+                  value: farmacia-pedagogia
+                - label: Liderança, Comunicação e Línguas
+                  value: lideranca-linguas
+                - label: Comunicação Digital e Fotografia
+                  value: digital-fotografia
+                - label: Produtividade e Saúde Complementar
+                  value: produtividade-saude
+          - name: objective
+            label: Objetivos (opcional)
+            type: text
+
+  - name: timeline
+    label: Cronograma Vertical (2007 – 2026)
+    type: file
+    path: src/content/timeline.json
+    fields:
+      - name: items
+        label: Marcos cronológicos
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{date} — {title}"
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: date
+            label: Data ou período apresentado
+            type: string
+            required: true
+          - name: sortYear
+            label: Ano de referência
+            type: number
+            required: true
+          - name: title
+            label: Título
+            type: string
+            required: true
+          - name: subtitle
+            label: Entidade / Subtítulo
+            type: string
+            required: true
+          - name: meta
+            label: Informação adicional (opcional)
+            type: string
+          - name: category
+            label: Categoria
+            type: select
+            required: true
+            options:
+              values:
+                - label: Experiência Profissional
+                  value: experiencia
+                - label: Formação Académica
+                  value: academica
+                - label: Formação Contínua
+                  value: continua
+
+  - name: skills
+    label: Competências e Perfil Pessoal
+    type: file
+    path: src/content/skills.json
+    fields:
+      - name: technicalSkills
+        label: Competências técnicas
+        type: string
+        list: true
+      - name: certifiedCompetencyAreas
+        label: Competências certificadas (SNQ / OFP)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{area}"
+        fields:
+          - name: area
+            label: Área de competência
+            type: string
+            required: true
+          - name: items
+            label: Competências da área
+            type: string
+            list: true
+      - name: personalProfile
+        label: Perfil pessoal
+        type: string
+        list: true
+
+  - name: projects
+    label: Projetos
+    type: file
+    path: src/content/projects.json
+    description: A secção de Projetos só aparece no website quando existir pelo menos um projeto listado.
+    fields:
+      - name: items
+        label: Lista de projetos
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title} ({period})"
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: title
+            label: Título do projeto
+            type: string
+            required: true
+          - name: period
+            label: Período / Ano
+            type: string
+          - name: role
+            label: Função / Contexto
+            type: string
+          - name: summary
+            label: Descrição
+            type: text
+            required: true
+          - name: image
+            label: Imagem (opcional)
+            type: image
+          - name: link
+            label: Ligação externa (opcional)
+            type: string

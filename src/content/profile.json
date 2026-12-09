@@ -1,0 +1,40 @@
+{
+  "fullName": "Clara Daniela Ferreira Martins",
+  "shortName": "Clara Martins",
+  "role": "Técnica de Farmácia",
+  "location": "Rebordões, Santo Tirso",
+  "birthDate": "20 abril 1989",
+  "phone": "919 919 005",
+  "email": "c.danielaf.martins@gmail.com",
+  "drivingLicense": "Carta de condução",
+  "photoUrl": "/assets/aistudio/DSC02355_1_bc0c2e66.jpg",
+  "summary": "Técnica de Farmácia licenciada com mais de 10 anos de experiência em farmácia comunitária e passagem por farmácia hospitalar no Instituto Português de Oncologia do Porto. Profissional rigorosa, organizada e orientada para o trabalho em equipa, com sólida formação em farmacologia e gestão de medicamentos. Comprometida com o cumprimento de protocolos, a segurança do utente e a qualidade do serviço prestado.",
+  "availability": [
+    "Turnos rotativos (8h–20h)",
+    "Segunda a sexta-feira",
+    "Fins de semana quando necessário"
+  ],
+  "complementaryHealth": [
+    "Naturopatia (EMAC, 2014–2016)",
+    "Aromaterapia Clínica (EMAC)",
+    "Técnicas de Diagnóstico — 5 Movimentos"
+  ],
+  "keyHighlights": [
+    {
+      "value": "+10 Anos",
+      "label": "Experiência em farmácia comunitária"
+    },
+    {
+      "value": "IPO Porto",
+      "label": "Passagem por farmácia hospitalar no Instituto Português de Oncologia do Porto"
+    },
+    {
+      "value": "CESPU · EMAC · UMinho",
+      "label": "Licenciatura em Farmácia, Naturopatia, Aromaterapia Clínica e cursos UMinho"
+    },
+    {
+      "value": "2019 – 2026",
+      "label": "Formação contínua certificada em saúde, gestão, línguas e digital"
+    }
+  ]
+}

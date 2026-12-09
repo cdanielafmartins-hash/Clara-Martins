@@ -1,0 +1,42 @@
+{
+  "technicalSkills": [
+    "Dispensa e aconselhamento de medicamentos",
+    "Organização e reposição de stocks",
+    "Preparação e rotulagem de produtos",
+    "Controlo de validades e armazenamento",
+    "Cumprimento de protocolos e normas",
+    "Farmacologia e interações medicamentosas",
+    "FIT Técnico-Científico (ANF)",
+    "FIT Tecnológico (ANF)"
+  ],
+  "certifiedCompetencyAreas": [
+    {
+      "area": "Comunicação, Liderança e Línguas (SNQ / OFP)",
+      "items": [
+        "Comunicação interpessoal - comunicação assertiva",
+        "Liderança e coaching · Liderança e motivação de equipas",
+        "Inteligência emocional",
+        "Inglês A2 · Interagir em inglês no setor dos serviços às empresas"
+      ]
+    },
+    {
+      "area": "Comunicação Digital, Multimédia e Escritório (SNQ / OFP)",
+      "items": [
+        "Processador de texto · Processador de texto - funcionalidades avançadas",
+        "Folha de cálculo - funcionalidades avançadas",
+        "Adobe Photoshop · Efetuar edição fotográfica",
+        "Meios de comunicação digital · Publicidade nas redes sociais"
+      ]
+    }
+  ],
+  "personalProfile": [
+    "Rigor e método",
+    "Responsabilidade",
+    "Equipa",
+    "Empatia",
+    "Disponibilidade",
+    "Adaptabilidade",
+    "Atenção ao detalhe",
+    "Comunicação clara"
+  ]
+}
