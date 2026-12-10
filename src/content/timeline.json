@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "tl-uc02616",
-      "date": "03/11/2026",
+      "date": "Nov 2026",
       "sortYear": 2026,
       "title": "Efetuar edição fotográfica",
       "subtitle": "UFCD UC02616 · SNQ",
@@ -11,7 +11,7 @@
     },
     {
       "id": "tl-uc00295",
-      "date": "29/10/2026",
+      "date": "Out 2026",
       "sortYear": 2026,
       "title": "Interagir em inglês no setor dos serviços às empresas",
       "subtitle": "UFCD UC00295 · SNQ",
@@ -20,7 +20,7 @@
     },
     {
       "id": "tl-uc02296",
-      "date": "29/09/2026",
+      "date": "Set 2026",
       "sortYear": 2026,
       "title": "Conceber portfólios fotográficos para projetos de comunicação gráfica",
       "subtitle": "UFCD UC02296 · SNQ",
@@ -29,7 +29,7 @@
     },
     {
       "id": "tl-0350",
-      "date": "22/07/2026",
+      "date": "Jul 2026",
       "sortYear": 2026,
       "title": "Comunicação interpessoal - comunicação assertiva",
       "subtitle": "UFCD 0350 · SNQ",
@@ -38,7 +38,7 @@
     },
     {
       "id": "tl-uc02210",
-      "date": "12/06/2026",
+      "date": "Jun 2026",
       "sortYear": 2026,
       "title": "Criar e desenvolver conteúdos, animações e aplicações multimédia para dispositivos móveis",
       "subtitle": "UFCD UC02210 · SNQ",
@@ -47,7 +47,7 @@
     },
     {
       "id": "tl-uc02198",
-      "date": "12/05/2026",
+      "date": "Maio 2026",
       "sortYear": 2026,
       "title": "Planear a apresentação promocional de um projeto audiovisual",
       "subtitle": "UFCD UC02198 · SNQ",
@@ -69,7 +69,6 @@
       "sortYear": 2025,
       "title": "Gestão de Stress para o Alto Rendimento · Liderar para o Alto Rendimento",
       "subtitle": "Universidade do Minho · Braga",
-      "meta": "",
       "category": "academica"
     },
     {
@@ -87,7 +86,6 @@
       "sortYear": 2025,
       "title": "Comunicação, Conflitos e Negociação p/ Alto Rendimento",
       "subtitle": "Universidade do Minho · Braga",
-      "meta": "",
       "category": "academica"
     },
     {
@@ -105,12 +103,11 @@
       "sortYear": 2024,
       "title": "Formação Pedagógica Inicial de Formadores",
       "subtitle": "School House · V. N. de Famalicão",
-      "meta": "",
       "category": "continua"
     },
     {
       "id": "tl-photoshop",
-      "date": "21/11/2024",
+      "date": "Nov 2024",
       "sortYear": 2024,
       "title": "Adobe Photoshop",
       "subtitle": "Formação Profissional (OFP)",
@@ -119,7 +116,7 @@
     },
     {
       "id": "tl-mercados",
-      "date": "27/06/2024",
+      "date": "Jun 2024",
       "sortYear": 2024,
       "title": "Mercados e Mostras Urbanos - Formação + Próxima",
       "subtitle": "Formação Profissional (OFP)",
@@ -128,7 +125,7 @@
     },
     {
       "id": "tl-monteiro-mamede",
-      "date": "Ago 2012 – Mai 2024",
+      "date": "Ago 2012 – Maio 2024",
       "sortYear": 2024,
       "title": "Técnica de Farmácia",
       "subtitle": "Farmácia Monteiro Mamede, Soc. Uni. Lda · Agrela",
@@ -137,7 +134,7 @@
     },
     {
       "id": "tl-10319",
-      "date": "09/10/2023",
+      "date": "Out 2023",
       "sortYear": 2023,
       "title": "Liderança e coaching",
       "subtitle": "UFCD 10319 · SNQ",
@@ -146,7 +143,7 @@
     },
     {
       "id": "tl-10785",
-      "date": "31/07/2023",
+      "date": "Jul 2023",
       "sortYear": 2023,
       "title": "Publicidade nas redes sociais",
       "subtitle": "UFCD 10785 · SNQ",
@@ -155,7 +152,7 @@
     },
     {
       "id": "tl-5436",
-      "date": "27/07/2023",
+      "date": "Jul 2023",
       "sortYear": 2023,
       "title": "Liderança e motivação de equipas",
       "subtitle": "UFCD 5436 · SNQ",
@@ -164,7 +161,7 @@
     },
     {
       "id": "tl-9208",
-      "date": "18/05/2023",
+      "date": "Maio 2023",
       "sortYear": 2023,
       "title": "Inteligência emocional",
       "subtitle": "UFCD 9208 · SNQ",
@@ -173,7 +170,7 @@
     },
     {
       "id": "tl-massagens",
-      "date": "17/02/2022",
+      "date": "Fev 2022",
       "sortYear": 2022,
       "title": "Técnicas de Tratamentos Corporais e Massagens",
       "subtitle": "Formação Profissional (OFP)",
@@ -182,7 +179,7 @@
     },
     {
       "id": "tl-5-movimentos",
-      "date": "07/02/2022",
+      "date": "Fev 2022",
       "sortYear": 2022,
       "title": "Técnicas de Diagnóstico segundo a lei dos 5 Movimentos aplicadas à Aromaterapia Clínica",
       "subtitle": "Formação Profissional (OFP)",
@@ -191,7 +188,7 @@
     },
     {
       "id": "tl-0755",
-      "date": "17/05/2021",
+      "date": "Maio 2021",
       "sortYear": 2021,
       "title": "Processador de texto - funcionalidades avançadas",
       "subtitle": "UFCD 0755 · SNQ",
@@ -200,7 +197,7 @@
     },
     {
       "id": "tl-0754",
-      "date": "25/04/2021",
+      "date": "Abr 2021",
       "sortYear": 2021,
       "title": "Processador de texto",
       "subtitle": "UFCD 0754 · SNQ",
@@ -209,7 +206,7 @@
     },
     {
       "id": "tl-9216",
-      "date": "30/03/2021",
+      "date": "Mar 2021",
       "sortYear": 2021,
       "title": "Meios de comunicação digital",
       "subtitle": "UFCD 9216 · SNQ",
@@ -218,7 +215,7 @@
     },
     {
       "id": "tl-fit-tc",
-      "date": "10/12/2020",
+      "date": "Dez 2020",
       "sortYear": 2020,
       "title": "FIT - Técnico-Científico",
       "subtitle": "ANF · Formação Profissional",
@@ -227,7 +224,7 @@
     },
     {
       "id": "tl-fit-tec",
-      "date": "18/11/2020",
+      "date": "Nov 2020",
       "sortYear": 2020,
       "title": "FIT - Tecnológica",
       "subtitle": "ANF · Formação Profissional",
@@ -236,7 +233,7 @@
     },
     {
       "id": "tl-0757",
-      "date": "12/10/2020",
+      "date": "Out 2020",
       "sortYear": 2020,
       "title": "Folha de cálculo - funcionalidades avançadas",
       "subtitle": "UFCD 0757 · SNQ",
@@ -258,7 +255,6 @@
       "sortYear": 2016,
       "title": "Naturopatia",
       "subtitle": "EMAC – Saúde Integral · Porto",
-      "meta": "",
       "category": "academica"
     },
     {
@@ -267,7 +263,6 @@
       "sortYear": 2012,
       "title": "Técnica de Farmácia",
       "subtitle": "Farmácia Vilalva · Santo Tirso",
-      "meta": "",
       "category": "experiencia"
     },
     {
@@ -283,9 +278,8 @@
       "id": "tl-vilalva-estagio",
       "date": "Nov 2010 – Mai 2011",
       "sortYear": 2011,
-      "title": "Estagiária de Farmácia",
+      "title": "Estágio — Farmácia Comunitária",
       "subtitle": "Farmácia Vilalva · Santo Tirso",
-      "meta": "",
       "category": "experiencia"
     },
     {
@@ -294,7 +288,6 @@
       "sortYear": 2011,
       "title": "Licenciatura em Farmácia",
       "subtitle": "CESPU · Vila Nova de Famalicão",
-      "meta": "",
       "category": "academica"
     },
     {
@@ -303,7 +296,6 @@
       "sortYear": 2010,
       "title": "Outros Contextos Profissionais",
       "subtitle": "Junta de Freguesia e CTT (2008–2010) · Bitocles Café (2010) · Pingo Doce (2007)",
-      "meta": "",
       "category": "experiencia"
     }
   ]
