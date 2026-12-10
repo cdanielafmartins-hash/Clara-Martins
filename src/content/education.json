@@ -6,9 +6,7 @@
       "institution": "CESPU",
       "location": "Vila Nova de Famalicão",
       "period": "2007 – 2011",
-      "categoryLabel": "Formação Académica",
-      "subModules": [],
-      "courses": []
+      "categoryLabel": "Formação Académica"
     },
     {
       "id": "emac-naturopatia",
@@ -16,50 +14,47 @@
       "institution": "EMAC – Saúde Integral",
       "location": "Porto",
       "period": "2014 – 2016",
-      "categoryLabel": "Formação Académica",
-      "subModules": [],
-      "courses": []
+      "categoryLabel": "Formação Académica"
     },
     {
       "id": "emac-aromaterapia",
       "title": "Aromaterapia Clínica Integrativa",
-      "institution": "EMAC",
-      "location": "",
+      "institution": "EMAC – Saúde Integral",
+      "location": "Porto",
       "period": "2019",
       "categoryLabel": "Formação Complementar em Saúde",
       "subModules": [
         {
           "title": "Aromaterapia Biológica Nível II",
           "duration": "60:00",
-          "date": "13/12/2019",
+          "date": "Dez 2019",
           "objective": "Conhecer os vários métodos de Diagnóstico Emocional e usar os óleos essenciais mais indicados para o tratamento das diferentes patologias."
         },
         {
           "title": "Aromaterapia nas Patologias do Sistema Osteomuscular",
           "duration": "16:00",
-          "date": "14/07/2019",
+          "date": "Jul 2019",
           "objective": "Pretende-se que os formandos conheçam os óleos essenciais com ação no sistema osteomuscular."
         },
         {
           "title": "Aromaterapia nas Patologias do Sistema Reprodutor e Urinário",
           "duration": "16:00",
-          "date": "14/04/2019",
+          "date": "Abril 2019",
           "objective": "Pretende-se que os formandos conheçam os óleos essenciais com ação no sistema reprodutor e urinário, e as técnicas de utilização dos mesmos na prática clínica e no auxílio como tratamento destas patologias."
         },
         {
           "title": "Aromaterapia nas Patologias do Sistema Nervoso",
           "duration": "16:00",
-          "date": "10/02/2019",
+          "date": "Fev 2019",
           "objective": "Dotar os formandos de conhecimentos e técnicas de aromaterapia clínica, de forma a saber aplicar tais conhecimentos na prática clínica na abordagem das patologias do sistema nervoso."
         },
         {
           "title": "Técnicas de Diagnóstico segundo a lei dos 5 Movimentos aplicadas à Aromaterapia Clínica",
           "duration": "10:00",
-          "date": "07/02/2022",
+          "date": "Fev 2022",
           "objective": "Que o aluno consiga formular um diagnóstico estabelecendo um raciocínio simples e eficaz na elaboração de um protocolo de tratamento, segundo a lei dos 5 Movimentos."
         }
-      ],
-      "courses": []
+      ]
     },
     {
       "id": "uminho-cursos",
@@ -68,7 +63,6 @@
       "location": "Braga",
       "period": "Fev – Dez 2025",
       "categoryLabel": "Certificações Universitárias",
-      "subModules": [],
       "courses": [
         {
           "title": "Comunicação, Conflitos e Negociação p/ Alto Rendimento",
@@ -87,48 +81,14 @@
   ],
   "certifications": [
     {
-      "id": "formadores-ccp",
-      "code": "",
-      "title": "Formação Pedagógica Inicial de Formadores",
-      "entity": "School House · V. N. de Famalicão",
-      "duration": "Certificação",
-      "credits": "",
-      "date": "Out – Dez 2024",
-      "category": "farmacia-pedagogia",
-      "objective": ""
-    },
-    {
-      "id": "fit-tc",
-      "code": "",
-      "title": "FIT - Técnico-Científico",
-      "entity": "ANF · Formação Profissional",
-      "duration": "36:00",
-      "credits": "",
-      "date": "10/12/2020",
-      "category": "farmacia-pedagogia",
-      "objective": "Transferência conteúdos Técnico Científica."
-    },
-    {
-      "id": "fit-tec",
-      "code": "",
-      "title": "FIT - Tecnológica",
-      "entity": "ANF · Formação Profissional",
-      "duration": "20:00",
-      "credits": "",
-      "date": "18/11/2020",
-      "category": "farmacia-pedagogia",
-      "objective": "Tecnologias e ferramentas informáticas de utilização em contexto de farmácia."
-    },
-    {
       "id": "ufcd-uc00295",
       "code": "UC00295",
       "title": "Interagir em inglês no setor dos serviços às empresas",
       "entity": "SNQ · UFCD",
       "duration": "50h",
       "credits": "4.5 pontos de crédito",
-      "date": "29/10/2026",
-      "category": "lideranca-linguas",
-      "objective": ""
+      "date": "Out 2026",
+      "category": "lideranca-linguas"
     },
     {
       "id": "ufcd-0350",
@@ -137,53 +97,8 @@
       "entity": "SNQ · UFCD",
       "duration": "50h",
       "credits": "4.5 pontos de crédito",
-      "date": "22/07/2026",
-      "category": "lideranca-linguas",
-      "objective": ""
-    },
-    {
-      "id": "ofp-ingles-a2",
-      "code": "",
-      "title": "Inglês A2",
-      "entity": "Formação Profissional (OFP)",
-      "duration": "90:00",
-      "credits": "",
-      "date": "27/06/2025",
-      "category": "lideranca-linguas",
-      "objective": "O principal objetivo desta formação é permitir aos formandos o desenvolvimento das competências comunicativas em inglês definidas no nível A2."
-    },
-    {
-      "id": "ufcd-10319",
-      "code": "10319",
-      "title": "Liderança e coaching",
-      "entity": "SNQ · UFCD",
-      "duration": "25h",
-      "credits": "2.25 pontos de crédito",
-      "date": "09/10/2023",
-      "category": "lideranca-linguas",
-      "objective": ""
-    },
-    {
-      "id": "ufcd-5436",
-      "code": "5436",
-      "title": "Liderança e motivação de equipas",
-      "entity": "SNQ · UFCD",
-      "duration": "50h",
-      "credits": "4.5 pontos de crédito",
-      "date": "27/07/2023",
-      "category": "lideranca-linguas",
-      "objective": ""
-    },
-    {
-      "id": "ufcd-9208",
-      "code": "9208",
-      "title": "Inteligência emocional",
-      "entity": "SNQ · UFCD",
-      "duration": "25h",
-      "credits": "2.25 pontos de crédito",
-      "date": "18/05/2023",
-      "category": "lideranca-linguas",
-      "objective": ""
+      "date": "Jul 2026",
+      "category": "lideranca-linguas"
     },
     {
       "id": "ufcd-uc02616",
@@ -192,9 +107,8 @@
       "entity": "SNQ · UFCD",
       "duration": "25h",
       "credits": "2.25 pontos de crédito",
-      "date": "03/11/2026",
-      "category": "digital-fotografia",
-      "objective": ""
+      "date": "Nov 2026",
+      "category": "digital-fotografia"
     },
     {
       "id": "ufcd-uc02296",
@@ -203,9 +117,8 @@
       "entity": "SNQ · UFCD",
       "duration": "25h",
       "credits": "2.25 pontos de crédito",
-      "date": "29/09/2026",
-      "category": "digital-fotografia",
-      "objective": ""
+      "date": "Set 2026",
+      "category": "digital-fotografia"
     },
     {
       "id": "ufcd-uc02210",
@@ -214,9 +127,8 @@
       "entity": "SNQ · UFCD",
       "duration": "25h",
       "credits": "2.25 pontos de crédito",
-      "date": "12/06/2026",
-      "category": "digital-fotografia",
-      "objective": ""
+      "date": "Jun 2026",
+      "category": "digital-fotografia"
     },
     {
       "id": "ufcd-uc02198",
@@ -225,31 +137,53 @@
       "entity": "SNQ · UFCD",
       "duration": "25h",
       "credits": "2.25 pontos de crédito",
-      "date": "12/05/2026",
-      "category": "digital-fotografia",
-      "objective": ""
+      "date": "Maio 2026",
+      "category": "digital-fotografia"
+    },
+    {
+      "id": "ofp-ingles-a2",
+      "title": "Inglês A2",
+      "entity": "Formação Profissional (OFP)",
+      "duration": "90:00",
+      "date": "Jun 2025",
+      "category": "lideranca-linguas",
+      "objective": "O principal objetivo desta formação é permitir aos formandos o desenvolvimento das competências comunicativas em inglês definidas no nível A2."
     },
     {
       "id": "ofp-photoshop",
-      "code": "",
       "title": "Adobe Photoshop",
       "entity": "Formação Profissional (OFP)",
       "duration": "50:00",
-      "credits": "",
-      "date": "21/11/2024",
+      "date": "Nov 2024",
       "category": "digital-fotografia",
       "objective": "Utilizar as ferramentas principais do Adobe Photoshop."
     },
     {
+      "id": "formadores-CCP",
+      "title": "Formação Pedagógica Inicial de Formadores",
+      "entity": "School House · V. N. de Famalicão",
+      "duration": "Certificação",
+      "date": "Out – Dez 2024",
+      "category": "farmacia-pedagogia"
+    },
+    {
       "id": "ofp-mercados",
-      "code": "",
       "title": "Mercados e Mostras Urbanos - Formação + Próxima",
       "entity": "Formação Profissional (OFP)",
       "duration": "24:00",
-      "credits": "",
-      "date": "27/06/2024",
+      "date": "Jun 2024",
       "category": "digital-fotografia",
       "objective": "Reconhecer a importância da embalagem e a sustentabilidade dos materiais utilizados; Adquirir e empregar técnicas de vendas ativas; Aprender noções base de comunicação em língua inglesa e em língua francesa; Valorizar a atividade comercial através de comunicação de imagem; Perceber os benefícios do marketing digital para empresas e profissionais; Aplicação final prática."
+    },
+    {
+      "id": "ufcd-10319",
+      "code": "10319",
+      "title": "Liderança e coaching",
+      "entity": "SNQ · UFCD",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "Out 2023",
+      "category": "lideranca-linguas"
     },
     {
       "id": "ufcd-10785",
@@ -258,29 +192,35 @@
       "entity": "SNQ · UFCD",
       "duration": "25h",
       "credits": "2.25 pontos de crédito",
-      "date": "31/07/2023",
-      "category": "digital-fotografia",
-      "objective": ""
+      "date": "Jul 2023",
+      "category": "digital-fotografia"
     },
     {
-      "id": "ufcd-9216",
-      "code": "9216",
-      "title": "Meios de comunicação digital",
+      "id": "ufcd-5436",
+      "code": "5436",
+      "title": "Liderança e motivação de equipas",
+      "entity": "SNQ · UFCD",
+      "duration": "50h",
+      "credits": "4.5 pontos de crédito",
+      "date": "Jul 2023",
+      "category": "lideranca-linguas"
+    },
+    {
+      "id": "ufcd-9208",
+      "code": "9208",
+      "title": "Inteligência emocional",
       "entity": "SNQ · UFCD",
       "duration": "25h",
       "credits": "2.25 pontos de crédito",
-      "date": "30/03/2021",
-      "category": "digital-fotografia",
-      "objective": ""
+      "date": "Maio 2023",
+      "category": "lideranca-linguas"
     },
     {
       "id": "ofp-massagens",
-      "code": "",
       "title": "Técnicas de Tratamentos Corporais e Massagens",
       "entity": "Formação Profissional (OFP)",
       "duration": "25:00",
-      "credits": "",
-      "date": "17/02/2022",
+      "date": "Fev 2022",
       "category": "produtividade-saude",
       "objective": "Este curso tem como objetivo geral desenvolver e qualificar o formando através de técnicas de massagens e tratamentos associados."
     },
@@ -291,9 +231,8 @@
       "entity": "SNQ · UFCD",
       "duration": "25h",
       "credits": "2.25 pontos de crédito",
-      "date": "17/05/2021",
-      "category": "produtividade-saude",
-      "objective": ""
+      "date": "Maio 2021",
+      "category": "produtividade-saude"
     },
     {
       "id": "ufcd-0754",
@@ -302,9 +241,36 @@
       "entity": "SNQ · UFCD",
       "duration": "50h",
       "credits": "4.5 pontos de crédito",
-      "date": "25/04/2021",
-      "category": "produtividade-saude",
-      "objective": ""
+      "date": "Abr 2021",
+      "category": "produtividade-saude"
+    },
+    {
+      "id": "ufcd-9216",
+      "code": "9216",
+      "title": "Meios de comunicação digital",
+      "entity": "SNQ · UFCD",
+      "duration": "25h",
+      "credits": "2.25 pontos de crédito",
+      "date": "Mar 2021",
+      "category": "digital-fotografia"
+    },
+    {
+      "id": "fit-tc",
+      "title": "FIT - Técnico-Científico",
+      "entity": "ANF · Formação Profissional",
+      "duration": "36:00",
+      "date": "Dez 2020",
+      "category": "farmacia-pedagogia",
+      "objective": "Transferência conteúdos Técnico Científica."
+    },
+    {
+      "id": "fit-tec",
+      "title": "FIT - Tecnológica",
+      "entity": "ANF · Formação Profissional",
+      "duration": "20:00",
+      "date": "Nov 2020",
+      "category": "farmacia-pedagogia",
+      "objective": "Tecnologias e ferramentas informáticas de utilização em contexto de farmácia."
     },
     {
       "id": "ufcd-0757",
@@ -313,9 +279,8 @@
       "entity": "SNQ · UFCD",
       "duration": "25h",
       "credits": "2.25 pontos de crédito",
-      "date": "12/10/2020",
-      "category": "produtividade-saude",
-      "objective": ""
+      "date": "Out 2020",
+      "category": "produtividade-saude"
     }
   ]
 }
