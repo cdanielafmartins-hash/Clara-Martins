@@ -1,5 +1,5 @@
 {
-  "fullName": "Clara Martins",
+  "fullName": "Clara Daniela Ferreira Martins",
   "shortName": "Clara Martins",
   "role": "Técnica de Farmácia",
   "location": "Santo Tirso",
@@ -7,16 +7,19 @@
   "email": "c.danielaf.martins@gmail.com",
   "drivingLicense": "Carta de condução",
   "photoUrl": "/assets/aistudio/DSC02355_1_bc0c2e66.jpg",
-  "summary": "Técnica de Farmácia licenciada com mais de 10 anos de experiência em farmácia comunitária e passagem por farmácia hospitalar no Instituto Português de Oncologia do Porto. Profissional rigorosa, organizada e orientada para o trabalho em equipa, com sólida formação em farmacologia e gestão de medicamentos. Comprometida com o cumprimento de protocolos, a segurança do utente e a qualidade do serviço prestado.",
+  "summary": "Licenciada em Farmácia, com mais de 10 anos de experiência em farmácia comunitária e experiência em contexto hospitalar no Instituto Português de Oncologia do Porto (IPO).\n\nProfissional orientada para as pessoas, com forte sentido de responsabilidade, empatia e profissionalismo no atendimento. Destaco-me pelo rigor, método de trabalho, organização e atenção ao detalhe, aliados à capacidade de comunicação e de trabalho em equipa. Mantenho um compromisso constante com a qualidade do serviço, a segurança do utente e a eficiência dos processos.\n\nComplemento a formação em Farmácia com formação em Naturopatia, que me permitiu integrar conhecimentos de ambas as áreas e desenvolver uma abordagem mais abrangente, particularmente na área da suplementação.",
   "availability": [
-    "Turnos rotativos (8h–20h)",
-    "Segunda a sexta-feira",
+    "Turnos rotativos",
+    "Turnos noturnos",
+    "Horários de segunda a sexta-feira",
     "Fins de semana quando necessário"
   ],
   "complementaryHealth": [
     "Naturopatia (EMAC, 2014–2016)",
-    "Aromaterapia Clínica (EMAC)",
-    "Técnicas de Diagnóstico — 5 Movimentos"
+    "Aromaterapia Clínica (EMAC, 2019)",
+    "Comunicação, Conflitos e Negociação p/ Alto Rendimento (Universidade do Minho, 2025)",
+    "Gestão de Stress para o Alto Rendimento (Universidade do Minho, 2025)",
+    "Liderar para o Alto Rendimento (Universidade do Minho, 2025)"
   ],
   "keyHighlights": [
     {
@@ -25,15 +28,27 @@
     },
     {
       "value": "IPO Porto",
-      "label": "Passagem por farmácia hospitalar no Instituto Português de Oncologia do Porto"
+      "label": "Estágio na farmácia hospitalar no Instituto Português de Oncologia do Porto"
     },
     {
       "value": "CESPU · EMAC · UMinho",
       "label": "Licenciatura em Farmácia, Naturopatia, Aromaterapia Clínica e cursos UMinho"
     },
     {
-      "value": "2019 – 2026",
-      "label": "Formação contínua certificada em saúde, gestão, línguas e digital"
+      "value": "2019 - 2026",
+      "label": "Saúde, Farmácia e Bem-Estar"
+    },
+    {
+      "value": "2020 – 2021",
+      "label": "Gestão, Organização e Produtividade Digital"
+    },
+    {
+      "value": "2023 – 2026",
+      "label": "Comunicação, Relações Humanas e Liderança"
+    },
+    {
+      "value": "2026",
+      "label": "Inteligência Artificial e Novas Tecnologias"
     }
   ]
 }
